@@ -1,3 +1,8 @@
+
+⚠️ Important Notice: This repository has been archived.
+
+The project has moved to a new location. Please visit [vincentmli/loongfire](https://github.com/vincentmli/loongfire) for the latest updates and development.
+
 # BPFire - eBPF Network Firewall OS (eBPF 网络防火墙）
 
 # What is BPFire?
